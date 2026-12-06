@@ -1,8 +1,8 @@
 class TerminalCells < Formula
   desc "Living microscope slide in your terminal"
   homepage "https://github.com/kborer/cells"
-  url "https://github.com/kborer/cells/releases/download/v0.2.0/terminal_cells-0.2.0.tar.gz"
-  sha256 "d1c28c611861c2f25aef51b9ad2d6b1946feee48cdb657b7510fd36895906cf9"
+  url "https://github.com/kborer/cells/releases/download/v0.3.0/terminal_cells-0.3.0.tar.gz"
+  sha256 "cea804bab04f15292812ec15a6e3f86cee0400a7009481ff66291d670a0c357d"
   license "0BSD"
 
   depends_on "python@3.14"
