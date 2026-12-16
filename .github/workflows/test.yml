@@ -9,7 +9,8 @@ permissions:
 jobs:
   formula:
     name: Homebrew / ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}
+    # Use standard Intel macOS runners while ARM64 allocation is constrained.
+    runs-on: ${{ matrix.os == 'macos-latest' && 'macos-26-intel' || matrix.os }}
     timeout-minutes: 20
     strategy:
       fail-fast: false
