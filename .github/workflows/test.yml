@@ -9,7 +9,8 @@ permissions:
 jobs:
   formula:
     name: Homebrew / ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}
+    # Homebrew publishes macOS dependency bottles for Apple Silicon.
+    runs-on: ${{ matrix.os == 'macos-latest' && 'macos-15' || matrix.os }}
     timeout-minutes: 20
     strategy:
       fail-fast: false
